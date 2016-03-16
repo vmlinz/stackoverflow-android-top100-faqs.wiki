@@ -2,7 +2,9 @@
 
 https://stackoverflow.com/questions/6343166/how-to-fix-android-os-networkonmainthreadexception
 
-# How to fix android.os.NetworkOnMainThreadException?
+# Question
+
+*How to fix android.os.NetworkOnMainThreadException?*
 
 In the below code I got an error when running my Android project for RssReader.
 
